@@ -12,7 +12,7 @@ To address this security event, the network security team implemented:
   3. Network monitoring software to detect abnormal traffic patterns
   4. An IDS/IPS system to filter out some ICMP traffic based on suspicious characteristics
 
-Use this security event to create a plan to improve the company’s network security, following the National Institute of Standards and Technology (NIST) Cybersecurity Framework (CSF). Use the CSF to help you navigate through the different steps of analyzing this cybersecurity event and integrate analysis into a general security strategy. The analysis is broken into different parts in the template below:
+Use this security event to create a plan to improve the company’s network security, following the National Institute of Standards and Technology (NIST) Cybersecurity Framework (CSF). Use the CSF to help you navigate through the different steps of analyzing this cybersecurity event and integrate analysis into a general security strategy. The analysis is broken into different parts below:
   1. Identify security risks through regular audits of internal networks, systems, devices, and access privileges to identify potential gaps in security.
   2. Protect internal assets through the implementation of policies, procedures, training and tools that help mitigate cybersecurity threats.
   3. Detect potential security incidents and improve monitoring capabilities to increase the speed and efficiency of detections.
